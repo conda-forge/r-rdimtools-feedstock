@@ -3,7 +3,7 @@
 
 package:
   name: r-rdimtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 79aae1ef1439f565e28734f71b599bdc1c8896de4802d4fe74bedb0d605a3fc7
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
